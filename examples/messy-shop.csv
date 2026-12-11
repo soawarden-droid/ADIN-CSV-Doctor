@@ -1,0 +1,15 @@
+date,item,price_afn,qty,city,customer_email
+2026-12-01,Notebook,120,3,Kabul,ahmad@example.com
+2026-12-01,Pencil,20,10,kabul,ahmad@example.com
+2026-12-02, Notebook ,120,2,Kabul,NA
+2026-12-02,Bag,850,1,Herat,sara@example.com
+2026-12-03,Bag,850,1,Herat,sara@example.com
+2026-12-03,Bag,850,1,Herat,sara@example.com
+2026-12-04,Tea,300,,Kabul,-
+2026-12-05,Rice 5kg,620,4,Mazar,omar@example.com
+2026-12-06,Oil,450,2,KABUL,omar@example.com
+2026-12-07,Sugar,95,5,Herat,
+2026-12-08,Notebook,120,6,Kabul,laila@example.com
+2026-12-09,Notebook,99999,1,Kabul,laila@example.com
+,,,,,
+2026-12-10,Pencil,20,25,Herat,sara@example.com
